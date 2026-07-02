@@ -6,3 +6,5 @@ this is the new line that I am adding after the git starts tracking.
 
 
 this is the line that I am adding after the first commit
+
+This is the line that I have added post configuring the username and email
